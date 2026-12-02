@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manuel Colomé-Hidalgo, MD, PhD</title>
+<meta name="description" content="Manuel Colomé-Hidalgo, MD, PhD. Epidemiólogo. Evidencia para anticipar epidemias y cerrar brechas de inmunización en América Latina y el Caribe. Universidad Autónoma de Santo Domingo.">
+<meta property="og:title" content="Manuel Colomé-Hidalgo, MD, PhD">
+<meta property="og:description" content="Evidencia para anticipar epidemias y cerrar brechas de inmunización en América Latina y el Caribe.">
+<link rel="canonical" href="https://mcolome17.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Manuel Colomé-Hidalgo","honorificSuffix":"MD, PhD","jobTitle":"Director General de Investigaciones Científicas y Tecnológicas","worksFor":{"@type":"CollegeOrUniversity","name":"Universidad Autónoma de Santo Domingo"},"url":"https://mcolome17.github.io/",
+"sameAs":["https://orcid.org/0000-0002-4562-6491","https://scholar.google.es/citations?user=aKZ8i6IAAAAJ","https://www.linkedin.com/in/manuel-colom%C3%A9-m-d-ph-d-3b991bb0/","https://x.com/Manuel_Colome","https://www.instagram.com/colome7/","https://github.com/mcolome17"]}
+</script>
+<style>
+/* Principio editorial: cada dato aparece una sola vez; menos secciones, más aire. */
+:root{
+  --ink:#0b2545;--ink-2:#334a68;--muted:#6a7d96;--line:#e3eaf3;
+  --paper:#ffffff;--tint:#f4f7fc;--accent:#1b5fbf;
+  --serif:"Fraunces",Georgia,serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;font:17px/1.7 var(--sans);color:var(--ink);background:var(--paper)}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15;margin:0}
+h2{font-size:clamp(1.6rem,2.6vw,2rem);margin-bottom:28px}
+section{padding:96px 0}
+section.tint{background:var(--tint)}
+
+/* Navegación */
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{font-family:var(--serif);font-size:1.1rem;color:var(--ink)}
+nav{display:flex;gap:26px;overflow-x:auto;scrollbar-width:none}
+nav a{color:var(--ink-2);font-size:.92rem;white-space:nowrap;flex:none}
+.lang{flex:none;font:600 .78rem var(--sans);letter-spacing:.06em;color:var(--accent);background:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px;min-height:32px;cursor:pointer;margin-left:6px}
+.lang:hover{border-color:var(--accent)}
+nav{align-items:center}
+@media(max-width:720px){nav{gap:18px}.brand{display:none}header .wrap{justify-content:center}}
+
+/* Portada */
+.hero{padding:110px 0 100px}
+.hero .wrap{display:grid;grid-template-columns:1.6fr 1fr;gap:64px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,5vw,3.6rem);letter-spacing:-.015em}
+.hero .cred{font-size:1rem;color:var(--muted);margin:14px 0 0}
+.hero .statement{font-family:var(--serif);font-size:clamp(1.3rem,2.2vw,1.6rem);line-height:1.45;color:var(--ink-2);margin:32px 0 36px;max-width:30ch}
+.icons{display:flex;gap:4px;flex-wrap:wrap;margin-left:-8px}
+.icons a{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;color:var(--ink-2)}
+.icons a:hover{background:var(--tint);color:var(--accent)}
+.icons svg{width:20px;height:20px;fill:currentColor}
+.portrait{aspect-ratio:4/5;border-radius:4px;overflow:hidden;background:linear-gradient(165deg,#0b2545,#1b5fbf);display:grid;place-items:center;color:rgba(255,255,255,.85);font:400 4rem var(--serif)}
+.portrait img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:760px){.hero{padding:56px 0}.hero .wrap{grid-template-columns:1fr;gap:36px}.portrait{max-width:240px;order:-1}}
+
+/* Sobre mí */
+.bio{font-size:1.08rem;color:var(--ink-2);max-width:68ch}
+.bio p{margin:0 0 18px}
+details{margin-top:8px;color:var(--ink-2);max-width:68ch}
+summary{cursor:pointer;color:var(--accent);font-size:.92rem;font-weight:500}
+details p{font-size:.98rem}
+
+/* Investigación */
+.themes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.themes h3{font-size:1.2rem;margin-bottom:10px}
+.themes p{margin:0;color:var(--ink-2);font-size:.98rem}
+.themes div{border-top:2px solid var(--accent);padding-top:18px}
+.note{margin-top:36px;color:var(--muted);font-size:.95rem}
+@media(max-width:760px){.themes{grid-template-columns:1fr;gap:28px}}
+
+/* Publicaciones */
+.pubs{list-style:none;padding:0;margin:0}
+.pubs li{display:grid;grid-template-columns:70px minmax(0,1fr);gap:20px;padding:22px 0;border-top:1px solid var(--line)}
+.pubs li:last-child{border-bottom:1px solid var(--line)}
+.pubs .yr{font-family:var(--serif);color:var(--muted);font-size:1.05rem}
+.pubs a.t{display:block;color:var(--ink);font-family:var(--serif);font-size:1.12rem;line-height:1.35}
+.pubs .j{font-size:.9rem;color:var(--muted);margin-top:4px}
+.more{margin-top:24px;font-size:.95rem}
+.all{margin-top:28px;max-width:none}
+.all summary{font:500 .95rem var(--sans);color:var(--accent);cursor:pointer;padding:10px 0;list-style:none}
+.all summary::-webkit-details-marker{display:none}
+.all summary::before{content:"+ ";font-weight:600}
+.all[open] summary::before{content:"− "}
+.all .pubs a.t{font-size:1.02rem}
+.all .a{font-size:.88rem;color:var(--muted);margin-top:2px}
+.upd{font-size:.82rem;color:var(--muted);margin-top:14px}
+
+
+/* Trayectoria */
+.cv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:56px;row-gap:8px}
+.cv h3{font-family:var(--sans);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:0 0 12px}
+.cv ul{list-style:none;margin:0 0 34px;padding:0}
+.cv li{padding:9px 0;border-top:1px solid var(--line);font-size:.98rem}
+.cv li span{color:var(--muted)}
+.cv li a.plain-link{color:inherit;border-bottom:1px solid var(--line)}.cv li a.plain-link:hover{color:var(--accent);text-decoration:none}
+.cv li span a{color:var(--muted);border-bottom:1px solid var(--line)}.cv li span a:hover{color:var(--accent);text-decoration:none}
+.cv li .y{float:right;font-weight:400;color:var(--muted);margin-left:16px;font-variant-numeric:tabular-nums}
+@media(max-width:760px){.cv{grid-template-columns:1fr;gap:0}}
+
+/* Docencia */
+.tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+.tools h3{font-size:1.2rem;margin-bottom:8px}
+.tools p{margin:0 0 10px;color:var(--ink-2);font-size:.98rem}
+@media(max-width:760px){.tools{grid-template-columns:1fr}}
+.service{max-width:68ch}
+.svc-icons{display:flex;gap:12px;margin-bottom:14px;color:var(--accent)}
+.svc-icons svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.service h3{font-size:1.2rem;margin-bottom:8px}
+.service p{margin:0;color:var(--ink-2);font-size:.98rem}
+.service .cta{margin-top:20px}
+.submit{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;margin-top:44px;padding:24px 28px;background:#fff;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:4px}
+.submit h3{font-size:1.2rem;margin-bottom:4px}.submit p{margin:0;color:var(--ink-2);font-size:.98rem}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:4px;background:var(--accent);color:#fff;font-weight:500;font-size:.95rem}
+.btn:hover{text-decoration:none;background:#164f9f}
+
+/* Contacto y prensa */
+.contact{background:var(--ink);color:#dce6f3}
+.contact h2{color:#fff}
+.contact a{color:#a9cbff}
+.contact .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px}
+.contact .mail{font:400 clamp(1.3rem,2.4vw,1.7rem) var(--serif);margin:0 0 14px;overflow-wrap:anywhere}
+.contact .mail a{color:#fff;border-bottom:1px solid rgba(255,255,255,.3)}
+.contact .mail a:hover{text-decoration:none;border-color:#fff}
+.copy-link{font:400 .82rem var(--sans);color:#9fb2c9;background:none;border:0;padding:8px 4px;margin-left:6px;cursor:pointer;vertical-align:middle;text-decoration:underline;text-underline-offset:3px}
+.copy-link:hover{color:#fff}
+.contact .muted{color:#9fb2c9;font-size:.95rem}
+.contact .icons a{color:#dce6f3}.contact .icons a:hover{background:rgba(255,255,255,.08);color:#fff}
+.press{border-top:1px solid rgba(255,255,255,.18);padding-top:18px}
+.press p{font-size:.95rem;margin:0 0 14px}
+.press button{font:400 .88rem var(--sans);color:#dce6f3;background:none;border:1px solid rgba(255,255,255,.35);border-radius:4px;padding:10px 16px;cursor:pointer;min-height:44px}
+.press button:hover{border-color:#fff;color:#fff}
+.press-btns{display:flex;flex-wrap:wrap;gap:10px}
+.contact .press-kit{display:inline-flex;align-items:center;min-height:44px;padding:10px 16px;border-radius:4px;background:#fff;color:var(--ink);font:500 .88rem var(--sans)}
+.contact .press-kit:hover{text-decoration:none;opacity:.92}
+@media(max-width:760px){.contact .grid{grid-template-columns:1fr;gap:36px}}
+footer{background:var(--ink);color:#7f93ad;font-size:.82rem;padding:0 0 32px}
+footer .wrap{border-top:1px solid rgba(255,255,255,.12);padding-top:22px}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <a class="brand" href="#">Manuel Colomé-Hidalgo</a>
+  <nav aria-label="Secciones">
+    <a href="#investigacion" data-en="Research">Investigación</a>
+    <a href="#trayectoria" data-en="Career">Trayectoria</a>
+    <a href="#docencia" data-en="Teaching">Docencia</a>
+    <a href="#servicios" data-en="Service">Servicio</a>
+    <a href="#contacto" data-en="Contact">Contacto</a>
+    <button type="button" class="lang" id="lang" aria-label="English version">EN</button>
+  </nav>
+</div></header>
+
+<main>
+<!-- 1. Quién es: nombre, credencial, una frase, enlaces -->
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>Manuel Colomé-Hidalgo</h1>
+    <p class="cred" data-en="MD, PhD · Epidemiologist · Universidad Autónoma de Santo Domingo">MD, PhD · Epidemiólogo · Universidad Autónoma de Santo Domingo</p>
+    <p class="statement" data-en="Evidence to anticipate epidemics and close immunization gaps in Latin America and the Caribbean.">Evidencia para anticipar epidemias y cerrar brechas de inmunización en América Latina y el Caribe.</p>
+    <div class="icons" id="icons-top"></div>
+  </div>
+  <div class="portrait"><img src="foto.jpg" alt="Manuel Colomé-Hidalgo" width="960" height="1200"></div>
+</div></section>
+
+<!-- 2. Semblanza: el único lugar donde se narran los cargos -->
+<section class="tint"><div class="wrap">
+  <!-- CARGOS ACTUALES: actualizar si cambian (semblanza, versión en inglés y semblanza de prensa) -->
+  <div class="bio">
+    <p data-en="Manuel Colomé-Hidalgo is a physician epidemiologist. He studies how infectious diseases spread and who is left unprotected against them, and uses that knowledge to develop early warning systems and inform more equitable vaccination policies in Latin America and the Caribbean. His work brings together epidemiological surveillance, mathematical modelling and artificial intelligence.">Manuel Colomé-Hidalgo es médico epidemiólogo. Estudia cómo se propagan las enfermedades infecciosas y quiénes quedan sin protección frente a ellas, y utiliza ese conocimiento para desarrollar sistemas de alerta temprana y orientar políticas de vacunación más equitativas en América Latina y el Caribe. Su trabajo integra la vigilancia epidemiológica, el modelamiento matemático y la inteligencia artificial.</p>
+    <p data-en="He is Director General of Scientific and Technological Research at the Universidad Autónoma de Santo Domingo, where he previously directed the Health Research Institute. He coordinates MIDAS Latin America and the Dominican node of the AI4PEP network, and is an Associate Editor of &lt;em&gt;Human Vaccines &amp;amp; Immunotherapeutics&lt;/em&gt;. For eleven years he headed the Epidemiology Service at the Dr. Hugo Mendoza Children’s Hospital, and he has advised the Pan American Health Organization, the World Bank and the Inter-American Development Bank.">Es Director General de Investigaciones Científicas y Tecnológicas de la Universidad Autónoma de Santo Domingo, donde antes dirigió el Instituto de Investigación en Salud. Coordina MIDAS Latin America y el nodo dominicano de la red AI4PEP, y es Editor Asociado de <em>Human Vaccines &amp; Immunotherapeutics</em>. Durante once años dirigió el Servicio de Epidemiología del Hospital Pediátrico Dr. Hugo Mendoza, y ha asesorado a la Organización Panamericana de la Salud, el Banco Mundial y el Banco Interamericano de Desarrollo.</p>
+    <p data-en="His work has been recognized with the Dominican Republic’s National Science Award in Health Sciences, Sergio Bencosme Ruiz Prize (2022), and the Corripio Foundation Award in Natural and Health Sciences, Epidemiology category (2023). He is a member of the Dominican Academy of Medicine.">Su trabajo ha sido reconocido con el Premio Nacional de Ciencias en Ciencias de la Salud, Premio Sergio Bencosme Ruiz (2022), y con el Premio Fundación Corripio en Ciencias Naturales y de la Salud, categoría Epidemiología (2023). Es miembro de la Academia Dominicana de Medicina.</p>
+  </div>
+</div></section>
+
+<!-- 3. Investigación: tres líneas, una frase cada una -->
+<section id="investigacion"><div class="wrap">
+  <h2 data-en="Research">Investigación</h2>
+  <div class="themes">
+    <div><h3 data-en="Anticipating epidemics">Anticipar epidemias</h3><p data-en="Early warning with artificial intelligence, modelling and outbreak response for infectious diseases.">Alerta temprana con inteligencia artificial, modelamiento y respuesta a brotes de enfermedades infecciosas.</p></div>
+    <div><h3 data-en="Immunization equity">Equidad en inmunización</h3><p data-en="Who is left out and why: coverage, inequalities, confidence and maternal and child immunization.">Quién queda fuera y por qué: coberturas, desigualdades, confianza e inmunización materno-infantil.</p></div>
+    <div><h3 data-en="Epidemiology and global health">Epidemiología y salud global</h3><p data-en="Research Group on Epidemiology and Global Health: evidence with an equity focus.">Grupo de Investigación en Epidemiología y Salud Global: evidencia con enfoque de equidad.</p></div>
+  </div>
+  <p class="note" data-en="Ongoing projects: early warning of arboviral diseases (&lt;a href=&quot;https://ai4pep.org/dominican-republic/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;AI4PEP&lt;/a&gt;), early warning of respiratory viruses (FONDOCYT) and vaccination in pregnancy (&lt;a href=&quot;https://vacunologialatam.org/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Latin American Society of Vaccinology&lt;/a&gt;).">Proyectos en curso: alerta temprana de arbovirosis (<a href="https://ai4pep.org/dominican-republic/" target="_blank" rel="noopener">AI4PEP</a>), alerta temprana de virus respiratorios (FONDOCYT) y vacunación en embarazadas (<a href="https://vacunologialatam.org/" target="_blank" rel="noopener">Sociedad Latinoamericana de Vacunología</a>).</p>
+</div></section>
+
+<!-- 4. Publicaciones: cinco, no todas -->
+<section id="publicaciones" class="tint"><div class="wrap">
+  <h2 data-en="Selected publications">Publicaciones seleccionadas</h2>
+  <ol class="pubs">
+    <li><span class="yr">2026</span><div><a class="t" href="https://doi.org/10.1093/oodh/oqag027" target="_blank" rel="noopener">Bayesian Forecasting as the Analytical Core of an AI-Assisted Early Warning System for Dengue Outbreaks during the 2023 Epidemic: Implementation and Emergency Management in a Dominican Pediatric Hospital</a><div class="j">Oxford Open Digital Health</div></div></li>
+    <li><span class="yr">2026</span><div><a class="t" href="https://doi.org/10.1016/j.vaccine.2026.129006" target="_blank" rel="noopener">Beyond zero-dose: routine immunization retention gaps in the Dominican Republic, 2019–2025</a><div class="j">Vaccine</div></div></li>
+    <li><span class="yr">2025</span><div><a class="t" href="https://doi.org/10.1126/scitranslmed.adq4326" target="_blank" rel="noopener">Synchronized dynamics of dengue across the Americas</a><div class="j">Science Translational Medicine</div></div></li>
+    <li><span class="yr">2025</span><div><a class="t" href="https://doi.org/10.1093/trstmh/traf104" target="_blank" rel="noopener">AI4PEP: Strengthening public health systems through the responsible application of artificial intelligence — lessons from the Dominican Republic</a><div class="j">Transactions of the Royal Society of Tropical Medicine and Hygiene</div></div></li>
+    <li><span class="yr">2020</span><div><a class="t" href="https://doi.org/10.26633/rpsp.2020.56" target="_blank" rel="noopener">Monitoring inequality changes in full immunization coverage in infants in Latin America and the Caribbean</a><div class="j">Revista Panamericana de Salud Pública</div></div></li>
+  </ol>
+  <details class="all" id="allpubs" hidden>
+    <summary><span data-en="See all publications">Ver todas las publicaciones</span> (<span id="npubs"></span>)</summary>
+    <ol class="pubs" id="orcidlist"></ol>
+    <p class="upd" id="orcidupd"></p>
+  </details>
+</div></section>
+
+<!-- 5. Trayectoria: lo que no está ya en la semblanza -->
+<section id="trayectoria"><div class="wrap">
+  <h2 data-en="Career">Trayectoria</h2>
+  <div class="cv">
+    <div>
+      <h3 data-en="Education">Formación</h3>
+      <ul>
+        <li data-en="&lt;b class=&quot;y&quot;&gt;2021&lt;/b&gt;PhD in Epidemiology and Public Health &lt;span&gt;· Universidad Rey Juan Carlos&lt;/span&gt;"><b class="y">2021</b>Doctor en Epidemiología y Salud Pública <span>· Universidad Rey Juan Carlos</span></li>
+        <li data-en="&lt;b class=&quot;y&quot;&gt;2023&lt;/b&gt;Expert Diploma in Emerging and High-Risk Viral Pathology and High-Level Isolation Unit Management &lt;span&gt;· Universidad Autónoma de Madrid&lt;/span&gt;"><b class="y">2023</b>Experto en Patología por Virus Emergentes, de Alto Riesgo y Manejo de Unidades de Aislamiento de Alto Nivel <span>· Universidad Autónoma de Madrid</span></li>
+        <li data-en="&lt;b class=&quot;y&quot;&gt;2016&lt;/b&gt;Master’s in Health Research &lt;span&gt;· Universidad San Jorge&lt;/span&gt;"><b class="y">2016</b>Máster en Investigación en Salud <span>· Universidad San Jorge</span></li>
+        <li data-en="&lt;b class=&quot;y&quot;&gt;2015&lt;/b&gt;Master’s in Bioethics &lt;span&gt;· Instituto Tecnológico de Santo Domingo&lt;/span&gt;"><b class="y">2015</b>Magíster en Bioética <span>· Instituto Tecnológico de Santo Domingo</span></li>
+        <li data-en="&lt;b class=&quot;y&quot;&gt;2010&lt;/b&gt;Doctor of Medicine &lt;span&gt;· Universidad Autónoma de Santo Domingo&lt;/span&gt;"><b class="y">2010</b>Doctor en Medicina <span>· Universidad Autónoma de Santo Domingo</span></li>
+      </ul>
+    </div>
+    <div>
+      <h3 data-en="Awards">Reconocimientos</h3>
+      <ul>
+        <li data-en="&lt;b class=&quot;y&quot;&gt;2022&lt;/b&gt;National Science Award &lt;span&gt;· Ministry of Higher Education, Science and Technology&lt;/span&gt;"><b class="y">2022</b>Premio Nacional de Ciencias <span>· Ministerio de Educación Superior, Ciencia y Tecnología</span></li>
+        <li data-en="&lt;b class=&quot;y&quot;&gt;2023&lt;/b&gt;National Medicine Award &lt;span&gt;· Academy of Sciences of the Dominican Republic&lt;/span&gt;"><b class="y">2023</b>Premio Nacional de Medicina <span>· Academia de Ciencias de la República Dominicana</span></li>
+        <li data-en="&lt;b class=&quot;y&quot;&gt;2023&lt;/b&gt;National Health Research Award &lt;span&gt;· Ministry of Public Health&lt;/span&gt;"><b class="y">2023</b>Premio Nacional de Investigación en Salud <span>· Ministerio de Salud Pública</span></li>
+        <li data-en="&lt;b class=&quot;y&quot;&gt;2023&lt;/b&gt;Corripio Foundation Award in Natural and Health Sciences &lt;span&gt;· &lt;a href=&quot;https://fundacioncorripio.org.do/galardonados-premio-fundacion-corripio/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Epidemiology category&lt;/a&gt;&lt;/span&gt;"><b class="y">2023</b>Premio Fundación Corripio en Ciencias Naturales y de la Salud <span>· <a href="https://fundacioncorripio.org.do/galardonados-premio-fundacion-corripio/" target="_blank" rel="noopener">Categoría Epidemiología</a></span></li>
+        <li data-en="&lt;b class=&quot;y&quot;&gt;2023&lt;/b&gt;Distinguished Alumni Award &lt;span&gt;· &lt;a href=&quot;https://egresados.intec.edu.do/component/zoo/item/manuel-emilio-colome-hidalgo?Itemid=224&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Instituto Tecnológico de Santo Domingo&lt;/a&gt;&lt;/span&gt;"><b class="y">2023</b>Premio Egresado Destacado <span>· <a href="https://egresados.intec.edu.do/component/zoo/item/manuel-emilio-colome-hidalgo?Itemid=224" target="_blank" rel="noopener">Instituto Tecnológico de Santo Domingo</a></span></li>
+      </ul>
+    </div>
+    <div>
+      <h3 data-en="Experience">Experiencia</h3>
+      <ul>
+        <li data-en="&lt;b class=&quot;y&quot;&gt;2026–2030&lt;/b&gt;Director General of Scientific and Technological Research &lt;span&gt;· Universidad Autónoma de Santo Domingo&lt;/span&gt;"><b class="y">2026–2030</b>Director General de Investigaciones Científicas y Tecnológicas <span>· Universidad Autónoma de Santo Domingo</span></li>
+        <li data-en="&lt;b class=&quot;y&quot;&gt;Since 2022&lt;/b&gt;Associate Editor &lt;span&gt;· &lt;a href=&quot;https://www.tandfonline.com/journals/khvi20/about-this-journal#editorial-board&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Human Vaccines &amp;amp; Immunotherapeutics&lt;/a&gt;&lt;/span&gt;"><b class="y">Desde 2022</b>Editor Asociado <span>· <a href="https://www.tandfonline.com/journals/khvi20/about-this-journal#editorial-board" target="_blank" rel="noopener">Revista Human Vaccines &amp; Immunotherapeutics</a></span></li>
+        <li data-en="&lt;b class=&quot;y&quot;&gt;2022–2026&lt;/b&gt;Director, Health Research Institute &lt;span&gt;· Universidad Autónoma de Santo Domingo&lt;/span&gt;"><b class="y">2022–2026</b>Director, Instituto de Investigación en Salud <span>· Universidad Autónoma de Santo Domingo</span></li>
+        <li data-en="&lt;b class=&quot;y&quot;&gt;2021, 2026&lt;/b&gt;National Consultant &lt;span&gt;· World Bank&lt;/span&gt;"><b class="y">2021, 2026</b>Consultor Nacional <span>· Banco Mundial</span></li>
+        <li data-en="&lt;b class=&quot;y&quot;&gt;2019–2020&lt;/b&gt;Epidemiology Coordinator &lt;span&gt;· National Health Service&lt;/span&gt;"><b class="y">2019–2020</b>Coordinador de Epidemiología <span>· Servicio Nacional de Salud</span></li>
+        <li data-en="&lt;b class=&quot;y&quot;&gt;2015–2026&lt;/b&gt;Head of the Epidemiology Service &lt;span&gt;· Dr. Hugo Mendoza Children’s Hospital&lt;/span&gt;"><b class="y">2015–2026</b>Gerente del Servicio de Epidemiología <span>· Hospital Pediátrico Dr. Hugo Mendoza</span></li>
+      </ul>
+    </div>
+    <div>
+      <h3 data-en="Memberships">Membresías</h3>
+      <ul>
+        <li data-en="Dominican Academy of Medicine">Academia Dominicana de Medicina</li>
+        <li><a class="plain-link" href="https://www.sigmaxi.org/" target="_blank" rel="noopener">Sigma Xi, The Scientific Research Honor Society</a> <span>· <a href="https://www.sigmaxi.org/members/member-directory?ln=colome-HIDALGO&amp;match=False" target="_blank" rel="noopener">Full Member</a></span></li>
+        <li data-en="Latin American Society of Pediatric Infectious Diseases">Sociedad Latinoamericana de Infectología Pediátrica</li>
+        <li data-en="Latin American Society of Vaccinology">Sociedad Latinoamericana de Vacunología</li>
+        <li data-en="Dominican Society of Hospital Epidemiology">Sociedad Dominicana de Epidemiología Hospitalaria</li>
+        <li data-en="Dominican Association of Pediatric Research">Asociación Dominicana de Investigaciones Pediátricas</li>
+      </ul>
+      <h3 style="margin-top:34px" data-en="International research networks">Redes internacionales de investigación</h3>
+      <ul>
+        <li data-en="Latin America Coordinator &lt;span&gt;· &lt;a href=&quot;https://midasnetwork.us/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Models of Infectious Disease Agent Study Network (MIDAS)&lt;/a&gt;&lt;/span&gt;">Coordinador para América Latina <span>· <a href="https://midasnetwork.us/" target="_blank" rel="noopener">Models of Infectious Disease Agent Study Network (MIDAS)</a></span></li>
+        <li data-en="Dominican Republic Node Coordinator &lt;span&gt;· &lt;a href=&quot;https://ai4pep.org/dominican-republic/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Artificial Intelligence for Pandemic and Epidemic Preparedness Network (AI4PEP)&lt;/a&gt;&lt;/span&gt;">Coordinador del nodo República Dominicana <span>· <a href="https://ai4pep.org/dominican-republic/" target="_blank" rel="noopener">Red de Inteligencia Artificial para la Preparación ante Epidemias y Pandemias (AI4PEP)</a></span></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<!-- 6. Docencia: solo lo que ya se puede abrir -->
+<section id="docencia" class="tint"><div class="wrap">
+  <h2 data-en="Teaching">Docencia</h2>
+  <div class="tools">
+    <div>
+      <h3 data-en="Research training">Formación de investigadores</h3>
+      <p data-en="Professor of Bioethics and Health Regulations in the UASD Medicine programme since 2017. Training of early-career researchers in the INSIS Health Research Fellowship (2022–2025).">Profesor de Bioética y Normativas en Salud en la carrera de Medicina de la UASD desde 2017. Formación de jóvenes investigadores en el Fellowship de Investigación en Salud del INSIS (2022–2025).</p>
+    </div>
+    <div>
+      <h3 data-en="Thesis Assistant">Asistente de Tesis</h3>
+      <p data-en="A free, open application that supports health sciences thesis students from study design to analysis.">Aplicación abierta y gratuita que acompaña a tesistas de ciencias de la salud desde el diseño hasta el análisis.</p>
+      <p data-en="&lt;a href=&quot;https://mcolome17.github.io/asistente-de-tesis/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Open the app&lt;/a&gt; · &lt;a href=&quot;https://doi.org/10.5281/zenodo.24444859&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;DOI&lt;/a&gt;"><a href="https://mcolome17.github.io/asistente-de-tesis/" target="_blank" rel="noopener">Abrir la aplicación</a> · <a href="https://doi.org/10.5281/zenodo.24444859" target="_blank" rel="noopener">DOI</a></p>
+    </div>
+  </div>
+  <div class="submit">
+    <div><h3 data-en="Assignment submission">Entrega de trabajos</h3><p data-en="For students in my postgraduate, thesis and special courses.">Para estudiantes de mis asignaturas de posgrado, tesis y cursos especiales.</p></div>
+    <a class="btn" href="https://forms.gle/pDG1jrHi7gvcisFo7" target="_blank" rel="noopener" data-en="Open submission form">Abrir formulario de entrega</a>
+  </div>
+</div></section>
+
+<!-- Servicios -->
+<section id="servicios"><div class="wrap">
+  <h2 data-en="Service">Servicio</h2>
+  <div class="service">
+    <div class="svc-icons" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
+      <svg viewBox="0 0 24 24"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6a6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></svg>
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+    </div>
+    <h3 data-en="Travel medicine">Medicina del viajero</h3>
+    <p data-en="Consultations for people travelling abroad, especially to tropical or endemic areas: destination and vaccination record review, required and recommended vaccines, prophylaxis, and advice on symptoms after travel. Care is also offered to children, pregnant women, older adults and immunocompromised travellers.">Consulta para personas que viajan al extranjero, sobre todo a zonas tropicales o endémicas: evaluación del destino y del esquema de vacunación, vacunas obligatorias y recomendadas, profilaxis, y orientación ante síntomas después del viaje. Incluye atención a niños, embarazadas, adultos mayores y personas inmunocomprometidas.</p>
+    <p class="cta"><a class="btn" data-href-en="https://wa.me/18299074530?text=Hello%2C%20I%20would%20like%20to%20book%20a%20travel%20medicine%20consultation." data-en="Book an appointment" href="https://wa.me/18299074530?text=Hola%2C%20quisiera%20agendar%20una%20consulta%20de%20Medicina%20del%20Viajero." target="_blank" rel="noopener">Agendar consulta</a></p>
+  </div>
+</div></section>
+</main>
+
+<!-- 7. Contacto y prensa -->
+<section id="contacto" class="contact"><div class="wrap">
+  <h2 data-en="Contact">Contacto</h2>
+  <div class="grid">
+    <div>
+      <p class="mail"><a id="mail" href="#contacto" data-u="mcolome17" data-d="uasd.edu.do">mcolome17 [arroba] uasd.edu.do</a> <button type="button" class="copy-link" id="copymail" data-k="copy">copiar</button></p>
+      <p class="muted" data-en="Health Research Institute (INSIS)&lt;br&gt;Faculty of Health Sciences&lt;br&gt;7th floor — Administrative Tower, UASD main campus&lt;br&gt;Office: &lt;a href=&quot;tel:+18095358273&quot;&gt;+1 (809) 535-8273&lt;/a&gt; / Ext. 3178">Instituto de Investigación en Salud (INSIS)<br>Facultad de Ciencias de la Salud<br>7mo piso — Torre Administrativa, UASD — SEDE<br>Despacho: <a href="tel:+18095358273">(809) 535-8273</a> / Ext. 3178</p>
+      <div class="icons" id="icons-bottom"></div>
+    </div>
+    <div class="press">
+      <p data-en="&lt;strong&gt;For press and events&lt;/strong&gt;"><strong>Para prensa y eventos</strong></p>
+      <!-- CARGOS ACTUALES: actualizar si cambian -->
+      <p id="pressbio" data-en="Manuel Colomé-Hidalgo, MD, PhD, is a physician epidemiologist and Director General of Scientific and Technological Research at the Universidad Autónoma de Santo Domingo. His research combines epidemiological surveillance, modelling and artificial intelligence to anticipate epidemics and reduce inequalities in vaccination. He coordinates MIDAS Latin America and the Dominican node of AI4PEP, and has received the National Science Award (2022) and the Corripio Foundation Award in Natural and Health Sciences (2023).">Manuel Colomé-Hidalgo, MD, PhD, es médico epidemiólogo y Director General de Investigaciones Científicas y Tecnológicas de la Universidad Autónoma de Santo Domingo. Su investigación combina vigilancia epidemiológica, modelamiento e inteligencia artificial para anticipar epidemias y reducir las desigualdades en vacunación. Coordina MIDAS Latin America y el nodo dominicano de AI4PEP, y ha recibido el Premio Nacional de Ciencias (2022) y el Premio Fundación Corripio en Ciencias Naturales y de la Salud (2023).</p>
+      <div class="press-btns"><button type="button" id="copy" data-k="copybio">Copiar semblanza</button><a class="press-kit" href="https://drive.google.com/drive/folders/1-IM7IM1x3nNaqvOg8_NJewvUZmuyHtLZ?usp=sharing" target="_blank" rel="noopener" data-en="Press kit">Kit de prensa</a></div>
+    </div>
+  </div>
+</div></section>
+<footer><div class="wrap">© 2026 Manuel Colomé-Hidalgo</div></footer>
+
+<script>
+{
+  const I = {
+    ORCID: ['https://orcid.org/0000-0002-4562-6491', '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="none" stroke="currentColor" stroke-width="1.6"/><text x="12" y="16.2" text-anchor="middle" font-family="Arial" font-weight="700" font-size="10.5" fill="currentColor">iD</text></svg>'],
+    'Google Scholar': ['https://scholar.google.es/citations?user=aKZ8i6IAAAAJ', '<svg viewBox="0 0 24 24"><path d="M12 3 1 9l11 6 9-4.9V17h2V9zM5 13.2v3.6L12 21l7-4.2v-3.6L12 17z"/></svg>'],
+    LinkedIn: ['https://www.linkedin.com/in/manuel-colom%C3%A9-m-d-ph-d-3b991bb0/', '<svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.48 2.48 0 1 1-4.96 0 2.48 2.48 0 0 1 4.96 0zM.22 8h4.56v14H.22zm8 0h4.37v1.92h.06c.61-1.15 2.1-2.37 4.32-2.37 4.62 0 5.47 3.04 5.47 6.99V22h-4.56v-6.62c0-1.58-.03-3.61-2.2-3.61-2.2 0-2.54 1.72-2.54 3.5V22H8.22z"/></svg>'],
+    X: ['https://x.com/Manuel_Colome', '<svg viewBox="0 0 24 24"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg>'],
+    Instagram: ['https://www.instagram.com/colome7/', '<svg viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3"/></svg>'],
+    GitHub: ['https://github.com/mcolome17', '<svg viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>'],
+    Email: ['#contacto', '<svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>']
+  };
+  // El correo se arma aquí, al cargar la página: no aparece escrito en el código HTML
+  const m = document.getElementById('mail'), addr = m.dataset.u + '@' + m.dataset.d;
+  m.textContent = addr;
+  m.href = 'mailto:' + addr;
+  I.Email[0] = 'mailto:' + addr;
+  // Idioma: textos fijos de la interfaz
+  const TX = {
+    es: { copy: 'copiar', copied: 'copiado', select: 'selecciona y copia', copybio: 'Copiar semblanza', copiedbio: 'Copiada', cites: 'citas', upd: 'Actualizado desde ORCID el ', btn: 'EN', btnlabel: 'English version', title: 'Manuel Colomé-Hidalgo, MD, PhD' },
+    en: { copy: 'copy', copied: 'copied', select: 'select and copy', copybio: 'Copy bio', copiedbio: 'Copied', cites: 'citations', upd: 'Updated from ORCID on ', btn: 'ES', btnlabel: 'Versión en español', title: 'Manuel Colomé-Hidalgo, MD, PhD' }
+  };
+  let lang = 'es';
+  try { lang = localStorage.getItem('lang') || ((navigator.language || '').toLowerCase().startsWith('es') ? 'es' : 'en'); } catch { lang = (navigator.language || '').toLowerCase().startsWith('es') ? 'es' : 'en'; }
+  if (lang !== 'en') lang = 'es';
+  const t = (k) => TX[lang][k];
+  let lastPubs = null;
+  const applyLang = () => {
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-en]').forEach((el) => {
+      if (el.dataset.es === undefined) el.dataset.es = el.innerHTML;
+      el.innerHTML = lang === 'en' ? el.dataset.en : el.dataset.es;
+    });
+    document.querySelectorAll('[data-href-en]').forEach((el) => {
+      if (el.dataset.hrefEs === undefined) el.dataset.hrefEs = el.getAttribute('href');
+      el.setAttribute('href', lang === 'en' ? el.dataset.hrefEn : el.dataset.hrefEs);
+    });
+    document.querySelectorAll('[data-k]').forEach((el) => { el.textContent = t(el.dataset.k); });
+    const b = document.getElementById('lang');
+    b.textContent = t('btn'); b.setAttribute('aria-label', t('btnlabel'));
+    if (lastPubs) showPubs(lastPubs);
+  };
+  document.getElementById('lang').addEventListener('click', () => {
+    lang = lang === 'es' ? 'en' : 'es';
+    try { localStorage.setItem('lang', lang); } catch {}
+    applyLang();
+  });
+
+  const cm = document.getElementById('copymail');
+  cm.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(addr); cm.textContent = t('copied'); }
+    catch { const r = document.createRange(); r.selectNodeContents(m); const s = getSelection(); s.removeAllRanges(); s.addRange(r); cm.textContent = t('select'); }
+    setTimeout(() => { cm.textContent = t('copy'); }, 1800);
+  });
+  const html = Object.entries(I).map(([n, [u, s]]) => `<a href="${u}"${u.startsWith('http') ? ' target="_blank" rel="noopener me"' : ''} aria-label="${n}" title="${n}">${s}</a>`).join('');
+  document.getElementById('icons-top').innerHTML = html;
+  document.getElementById('icons-bottom').innerHTML = html;
+  const btn = document.getElementById('copy');
+  btn.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(document.getElementById('pressbio').textContent); btn.textContent = t('copiedbio'); }
+    catch { const r = document.createRange(); r.selectNodeContents(document.getElementById('pressbio')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+    setTimeout(() => { btn.textContent = t('copybio'); }, 1800);
+  });
+
+  // Publicaciones desde ORCID: data/orcid.json se actualiza a diario con GitHub Actions
+  const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const showPubs = (d) => {
+    const works = (d && d.works || []).filter((w) => w.title).sort((a, b) => (b.year || 0) - (a.year || 0));
+    if (!works.length) return false;
+    lastPubs = d;
+    document.getElementById('npubs').textContent = works.length;
+    document.getElementById('orcidlist').innerHTML = works.map((w) => {
+      const href = w.doi ? 'https://doi.org/' + w.doi : w.url;
+      const t = href ? `<a class="t" href="${esc(href)}" target="_blank" rel="noopener">${esc(w.title)}</a>` : `<span class="t">${esc(w.title)}</span>`;
+      return `<li><span class="yr">${esc(w.year || '')}</span><div>${t}${w.authors ? `<div class="a">${esc(w.authors)}</div>` : ''}<div class="j">${esc(w.journal || '')}${w.citations ? ' · ' + esc(w.citations) + ' ' + t('cites') : ''}</div></div></li>`;
+    }).join('');
+    if (d.updated) document.getElementById('orcidupd').textContent = t('upd') + new Date(d.updated).toLocaleDateString(lang, { dateStyle: 'long' }) + '.';
+    document.getElementById('allpubs').hidden = false;
+    return true;
+  };
+  const liveOrcid = async () => {
+    try {
+      const r = await fetch('https://pub.orcid.org/v3.0/0000-0002-4562-6491/works', { headers: { Accept: 'application/json' } });
+      if (!r.ok) return null;
+      const d = await r.json();
+      return { updated: new Date().toISOString(), works: (d.group || []).map((g) => {
+        const s = g['work-summary'][0];
+        const doi = (g['external-ids']?.['external-id'] || []).find((x) => x['external-id-type'] === 'doi')?.['external-id-value'] || null;
+        return { title: s.title?.title?.value, year: Number(s['publication-date']?.year?.value) || null, journal: s['journal-title']?.value || null, doi, url: s.url?.value || null };
+      }) };
+    } catch { return null; }
+  };
+  applyLang();
+
+  fetch('data/orcid.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).catch(() => null).then(async (d) => {
+    // Antes del primer despliegue (datos de muestra), se intenta leer ORCID en vivo
+    if (d && d._seed) { const live = await liveOrcid(); if (live && showPubs(live)) return; }
+    showPubs(d);
+  });
+}
+</script>
+</body>
+</html>

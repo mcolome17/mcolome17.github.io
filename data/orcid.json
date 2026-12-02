@@ -1,0 +1,88 @@
+{
+  "_seed": true,
+  "updated": null,
+  "orcid": "0000-0002-4562-6491",
+  "metrics": null,
+  "works": [
+    {
+      "title": "AI4PEP: Strengthening public health systems through the responsible application of artificial intelligence—lessons from the Dominican Republic",
+      "year": 2025,
+      "journal": "Transactions of the Royal Society of Tropical Medicine and Hygiene",
+      "type": "journal-article",
+      "doi": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40973619/",
+      "authors": null,
+      "citations": null
+    },
+    {
+      "title": "Synchronized dynamics of dengue across the Americas",
+      "year": 2025,
+      "journal": "Science Translational Medicine",
+      "type": "journal-article",
+      "doi": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40834100/",
+      "authors": null,
+      "citations": null
+    },
+    {
+      "title": "Determinants of trust and acceptance of vaccines in the Dominican Republic",
+      "year": 2025,
+      "journal": "Revista Panamericana de Salud Pública",
+      "type": "journal-article",
+      "doi": null,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12244386/",
+      "authors": null,
+      "citations": null
+    },
+    {
+      "title": "Epidemiología y estacionalidad del virus respiratorio sincitial en la República Dominicana: un análisis del 2013 al 2023",
+      "year": 2025,
+      "journal": "Revista Chilena de Infectología",
+      "type": "journal-article",
+      "doi": null,
+      "url": "https://revinf.cl/index.php/revinf/article/view/2331",
+      "authors": null,
+      "citations": null
+    },
+    {
+      "title": "Dengue lethality and inequalities in the Region of the Americas between 2014 and 2023",
+      "year": 2024,
+      "journal": "Revista Panamericana de Salud Pública",
+      "type": "journal-article",
+      "doi": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39697268/",
+      "authors": null,
+      "citations": null
+    },
+    {
+      "title": "Tracking the impact of the COVID-19 pandemic on routine infant vaccinations in the Dominican Republic",
+      "year": 2022,
+      "journal": "Human Vaccines & Immunotherapeutics",
+      "type": "journal-article",
+      "doi": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34644243/",
+      "authors": null,
+      "citations": null
+    },
+    {
+      "title": "Exploring wealth-related inequalities in maternal and child health coverage in Latin America and the Caribbean",
+      "year": 2021,
+      "journal": "BMC Public Health",
+      "type": "journal-article",
+      "doi": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33423659/",
+      "authors": null,
+      "citations": null
+    },
+    {
+      "title": "Monitoring inequality changes in full immunization coverage in infants in Latin America and the Caribbean",
+      "year": 2020,
+      "journal": "Revista Panamericana de Salud Pública",
+      "type": "journal-article",
+      "doi": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32523606/",
+      "authors": null,
+      "citations": null
+    }
+  ]
+}
