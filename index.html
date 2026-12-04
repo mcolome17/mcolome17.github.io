@@ -388,8 +388,8 @@ footer .wrap{border-top:1px solid rgba(255,255,255,.12);padding-top:22px}
     document.getElementById('npubs').textContent = works.length;
     document.getElementById('orcidlist').innerHTML = works.map((w) => {
       const href = w.doi ? 'https://doi.org/' + w.doi : w.url;
-      const t = href ? `<a class="t" href="${esc(href)}" target="_blank" rel="noopener">${esc(w.title)}</a>` : `<span class="t">${esc(w.title)}</span>`;
-      return `<li><span class="yr">${esc(w.year || '')}</span><div>${t}${w.authors ? `<div class="a">${esc(w.authors)}</div>` : ''}<div class="j">${esc(w.journal || '')}${w.citations ? ' · ' + esc(w.citations) + ' ' + t('cites') : ''}</div></div></li>`;
+      const tt = href ? `<a class="t" href="${esc(href)}" target="_blank" rel="noopener">${esc(w.title)}</a>` : `<span class="t">${esc(w.title)}</span>`;
+      return `<li><span class="yr">${esc(w.year || '')}</span><div>${tt}${w.authors ? `<div class="a">${esc(w.authors)}</div>` : ''}<div class="j">${esc(w.journal || '')}${w.citations ? ' · ' + esc(w.citations) + ' ' + t('cites') : ''}</div></div></li>`;
     }).join('');
     if (d.updated) document.getElementById('orcidupd').textContent = t('upd') + new Date(d.updated).toLocaleDateString(lang, { dateStyle: 'long' }) + '.';
     document.getElementById('allpubs').hidden = false;
