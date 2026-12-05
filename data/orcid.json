@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-04T18:07:53.304Z",
+  "updated": "2026-12-05T18:09:30.294Z",
   "orcid": "0000-0002-4562-6491",
   "metrics": {
     "works": 47,
-    "citations": 156,
+    "citations": 155,
     "h_index": 7,
     "i10_index": 5,
     "source": "OpenAlex"
@@ -126,7 +126,7 @@
       "doi": "10.26633/rpsp.2025.69",
       "url": "https://doi.org/10.26633/rpsp.2025.69",
       "authors": "Colomé-Hidalgo M, Brea del Castillo J, Mougin N, Thomson A, McDermid P, Debbag R, et al.",
-      "citations": 2,
+      "citations": 1,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
