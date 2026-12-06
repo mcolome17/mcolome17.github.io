@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-05T18:09:30.294Z",
+  "updated": "2026-12-06T17:58:43.826Z",
   "orcid": "0000-0002-4562-6491",
   "metrics": {
     "works": 47,
-    "citations": 155,
+    "citations": 158,
     "h_index": 7,
-    "i10_index": 5,
+    "i10_index": 6,
     "source": "OpenAlex"
   },
   "works": [
@@ -104,7 +104,7 @@
       "doi": "10.1093/trstmh/traf104",
       "url": "https://doi.org/10.1093/trstmh/traf104",
       "authors": "Colomé-Hidalgo M, Batista Pozo CD, Pimentel MD, Morban DAH",
-      "citations": 4,
+      "citations": 5,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
@@ -181,7 +181,7 @@
       "doi": "10.1126/scitranslmed.adq4326",
       "url": "https://doi.org/10.1126/scitranslmed.adq4326",
       "authors": "Quandelacy TM, Vincente-González MF, Grillet ME, Colomé-Hidalgo M, Herrera D, Torres Aponte JM, et al.",
-      "citations": 21,
+      "citations": 22,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
@@ -301,7 +301,7 @@
       "doi": "10.1186/s41182-023-00517-9",
       "url": "https://doi.org/10.1186/s41182-023-00517-9",
       "authors": "Robert MA, Rodrigues HS, Herrera D, de Mata Donado Campos J, Morilla F, Del Águila Mejía J, et al.",
-      "citations": 9,
+      "citations": 10,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
