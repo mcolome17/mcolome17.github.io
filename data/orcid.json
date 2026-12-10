@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T21:27:09.157Z",
+  "updated": "2026-12-10T00:12:20.905Z",
   "orcid": "0000-0002-4562-6491",
   "metrics": {
     "works": 46,
@@ -17,7 +17,7 @@
       "doi": "10.62430/rtb20262412138",
       "url": "https://doi.org/10.62430/rtb20262412138",
       "authors": "Serrano M, Marte C, Gomez N, Colomé-Hidalgo M, Franco E, Alarcón-Elbal PM, et al.",
-      "citations": null,
+      "citations": 0,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
@@ -28,7 +28,7 @@
       "doi": "10.3389/fstro.2026.1877826",
       "url": "https://doi.org/10.3389/fstro.2026.1877826",
       "authors": "Then R, Muñoz M, Ramos C, Mota M, Sepulveda P, José L, et al.",
-      "citations": null,
+      "citations": 0,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
@@ -39,7 +39,7 @@
       "doi": "10.1093/oodh/oqag027",
       "url": "https://doi.org/10.1093/oodh/oqag027",
       "authors": "Colomé-Hidalgo M, Paulino-Ramírez R, Savvidou P, Martín-Sanz MB, Herrera Morban DA, Dauhajre Pimentel M, et al.",
-      "citations": null,
+      "citations": 0,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
@@ -50,7 +50,7 @@
       "doi": "10.1016/j.vaccine.2026.129006",
       "url": "https://doi.org/10.1016/j.vaccine.2026.129006",
       "authors": "Colomé-Hidalgo M, Brea J",
-      "citations": null,
+      "citations": 0,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
@@ -61,7 +61,7 @@
       "doi": "10.3390/jdad3040055",
       "url": "https://doi.org/10.3390/jdad3040055",
       "authors": "Guilbe JC, Iacucci E, Degaudenzi AV, Colomé-Hidalgo M, Vaschetto LM, Cavelier G, et al.",
-      "citations": null,
+      "citations": 0,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
@@ -82,7 +82,7 @@
       "doi": "10.22206/cisa.2026.v10i3.3692",
       "url": "https://doi.org/10.22206/cisa.2026.v10i3.3692",
       "authors": "Díaz Rancaño FM, Colomé-Hidalgo M",
-      "citations": null,
+      "citations": 0,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
@@ -93,7 +93,7 @@
       "doi": "10.3390/healthcare14020212",
       "url": "https://doi.org/10.3390/healthcare14020212",
       "authors": "Martinovic D, Jurcev Savicevic A, Gotovac M, Kljucevic Z, Pletikosa Pavic M, Kumric M, et al.",
-      "citations": null,
+      "citations": 1,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
@@ -104,7 +104,7 @@
       "doi": "10.1093/trstmh/traf104",
       "url": "https://doi.org/10.1093/trstmh/traf104",
       "authors": "Colomé-Hidalgo M, Batista Pozo CD, Pimentel MD, Morban DAH",
-      "citations": null,
+      "citations": 5,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
@@ -115,7 +115,7 @@
       "doi": "10.1111/1751-7915.70256",
       "url": "https://doi.org/10.1111/1751-7915.70256",
       "authors": "Rocha U, Bonidia R, Kong JD, Dauhajre M, Struchiner C, Goedert G, et al.",
-      "citations": null,
+      "citations": 4,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
@@ -126,7 +126,7 @@
       "doi": "10.26633/rpsp.2025.69",
       "url": "https://doi.org/10.26633/rpsp.2025.69",
       "authors": "Colomé-Hidalgo M, Brea del Castillo J, Mougin N, Thomson A, McDermid P, Debbag R, et al.",
-      "citations": null,
+      "citations": 1,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
@@ -137,7 +137,7 @@
       "doi": "10.1155/carm/8388244",
       "url": "https://doi.org/10.1155/carm/8388244",
       "authors": "Martín-Sanz MB, Lucas-Muñoz D, Colomé-Hidalgo M, Vásquez-Gómez G",
-      "citations": null,
+      "citations": 0,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
@@ -159,7 +159,7 @@
       "doi": "10.4067/s0716-10182025000300127",
       "url": "https://doi.org/10.4067/s0716-10182025000300127",
       "authors": "Colomé-Hidalgo M, Brea J, Debbag R, Ávila ML, Gallego M, Dauhajre M",
-      "citations": null,
+      "citations": 0,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
@@ -170,7 +170,7 @@
       "doi": "10.3389/fnins.2024.1476977",
       "url": "https://doi.org/10.3389/fnins.2024.1476977",
       "authors": "Martín-Sanz MB, Lucas-Muñoz D, Colomé-Hidalgo M",
-      "citations": null,
+      "citations": 0,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
@@ -181,7 +181,7 @@
       "doi": "10.1126/scitranslmed.adq4326",
       "url": "https://doi.org/10.1126/scitranslmed.adq4326",
       "authors": "Quandelacy TM, Vincente-González MF, Grillet ME, Colomé-Hidalgo M, Herrera D, Torres Aponte JM, et al.",
-      "citations": null,
+      "citations": 22,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
@@ -192,7 +192,7 @@
       "doi": "10.22206/cac.2024.v7i2.3318",
       "url": "https://doi.org/10.22206/cac.2024.v7i2.3318",
       "authors": "Colomé-Hidalgo M, Vallejo Degaudenzi A",
-      "citations": null,
+      "citations": 1,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
@@ -224,7 +224,7 @@
       "doi": "10.26633/rpsp.2024.139",
       "url": "https://doi.org/10.26633/rpsp.2024.139",
       "authors": "Gallego-Munuera M, Colomé-Hidalgo M",
-      "citations": null,
+      "citations": 13,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
@@ -235,7 +235,7 @@
       "doi": "10.22206/cisa.2024.v8i1.pp5-18",
       "url": "https://doi.org/10.22206/cisa.2024.v8i1.pp5-18",
       "authors": "Colomé-Hidalgo M, Herrera D, Brea Del Castillo J, Carrasco Sánchez CM, Dauhajre Pimentel MF, Jurcev Savicevic A, et al.",
-      "citations": null,
+      "citations": 1,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
@@ -257,7 +257,7 @@
       "doi": "10.59273/ajfe.v2i1.8431",
       "url": "https://doi.org/10.59273/ajfe.v2i1.8431",
       "authors": "Gil P, Colomé-Hidalgo M, Gil A",
-      "citations": null,
+      "citations": 1,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
@@ -290,7 +290,7 @@
       "doi": "10.3390/axioms12020150",
       "url": "https://doi.org/10.3390/axioms12020150",
       "authors": "Freitas A, Rodrigues HS, Martins N, Iutis A, Robert MA, Herrera D, et al.",
-      "citations": null,
+      "citations": 3,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
@@ -301,7 +301,7 @@
       "doi": "10.1186/s41182-023-00517-9",
       "url": "https://doi.org/10.1186/s41182-023-00517-9",
       "authors": "Robert MA, Rodrigues HS, Herrera D, de Mata Donado Campos J, Morilla F, Del Águila Mejía J, et al.",
-      "citations": null,
+      "citations": 10,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
@@ -312,7 +312,7 @@
       "doi": "10.22206/cysa.2022.v6i1.pp71-79",
       "url": "https://doi.org/10.22206/cysa.2022.v6i1.pp71-79",
       "authors": "De la Rosa Brito W, Mora A, Colomé Hidalgo M, Zyong Kim Y",
-      "citations": null,
+      "citations": 0,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
@@ -323,7 +323,7 @@
       "doi": "10.47300/actasidi-unicyt-2022-31",
       "url": "https://doi.org/10.47300/actasidi-unicyt-2022-31",
       "authors": "Mirabal Moray M, Colomé Hidalgo M, Jape Collins O, Soto Urdaneta J, Erick RS",
-      "citations": null,
+      "citations": 0,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
@@ -344,7 +344,7 @@
       "doi": "10.1080/21645515.2021.1972708",
       "url": "https://doi.org/10.1080/21645515.2021.1972708",
       "authors": "Colomé-Hidalgo M, Campos JD, Gil de Miguel Á",
-      "citations": null,
+      "citations": 16,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
@@ -355,7 +355,7 @@
       "doi": "10.22206/cysa.2021.v5i1.pp27-42",
       "url": "https://doi.org/10.22206/cysa.2021.v5i1.pp27-42",
       "authors": "Colomé-Hidalgo M, Herrera Morban DA, Méndez Núñez R, Torres Feliz ZL, Méndez Jorge M, Japa Rodríguez J, et al.",
-      "citations": null,
+      "citations": 7,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
@@ -377,7 +377,7 @@
       "doi": "10.22206/cysa.2021.v5i2.pp117-124",
       "url": "https://doi.org/10.22206/cysa.2021.v5i2.pp117-124",
       "authors": "Herrera Morban DA, Colomé-Hidalgo M, Torres ZL",
-      "citations": null,
+      "citations": 1,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
@@ -388,7 +388,7 @@
       "doi": "10.32388/xvsp3l",
       "url": "https://doi.org/10.32388/xvsp3l",
       "authors": "Colome Hidalgo ME",
-      "citations": null,
+      "citations": 0,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
@@ -399,7 +399,7 @@
       "doi": "10.24265/horizmed.2020.v20n2.06",
       "url": "https://doi.org/10.24265/horizmed.2020.v20n2.06",
       "authors": ", Herrera Morban DA, Colomé-Hidalgo M, ",
-      "citations": null,
+      "citations": 1,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
@@ -410,7 +410,7 @@
       "doi": "10.22206/cysa.2020.v4i2.pp37-44",
       "url": "https://doi.org/10.22206/cysa.2020.v4i2.pp37-44",
       "authors": "Herrera Morban DA, Colomé-Hidalgo M, Méndez Núñez R, Torres ZL, Cossety S, Alcántara Tiburcio T, et al.",
-      "citations": null,
+      "citations": 5,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
@@ -421,7 +421,7 @@
       "doi": "10.15517/rmucr.v14i2.44185",
       "url": "https://doi.org/10.15517/rmucr.v14i2.44185",
       "authors": "Colomé-Hidalgo M, Herrera Morban DA, Méndez Núñez R, Torres Feliz Z, Méndez Jorge M, Japa Rodríguez J, et al.",
-      "citations": null,
+      "citations": 0,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
@@ -432,7 +432,7 @@
       "doi": "10.26633/rpsp.2020.56",
       "url": "https://doi.org/10.26633/rpsp.2020.56",
       "authors": "Colomé-Hidalgo M, Donado Campos J, Gil de Miguel Á",
-      "citations": null,
+      "citations": 21,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
@@ -453,7 +453,7 @@
       "doi": "10.22206/cysa.2019.v3i1.pp15-21",
       "url": "https://doi.org/10.22206/cysa.2019.v3i1.pp15-21",
       "authors": "Colomé-Hidalgo M, Gil Fernández M, Silfa C",
-      "citations": null,
+      "citations": 4,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
