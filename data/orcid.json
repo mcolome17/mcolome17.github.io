@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-11T02:44:37.240Z",
+  "updated": "2026-12-12T02:35:55.749Z",
   "orcid": "0000-0002-4562-6491",
   "metrics": {
-    "works": 46,
+    "works": 45,
     "citations": 155,
     "h_index": 7,
     "i10_index": 6,
@@ -115,7 +115,7 @@
       "doi": "10.1111/1751-7915.70256",
       "url": "https://doi.org/10.1111/1751-7915.70256",
       "authors": "Rocha U, Bonidia R, Kong JD, Dauhajre M, Struchiner C, Goedert G, et al.",
-      "citations": 4,
+      "citations": 5,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
