@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-16T19:30:22.394Z",
+  "updated": "2026-12-17T15:53:04.507Z",
   "orcid": "0000-0002-4562-6491",
   "metrics": {
     "works": 45,
-    "citations": 158,
+    "citations": 159,
     "h_index": 7,
     "i10_index": 6,
     "source": "OpenAlex"
@@ -224,7 +224,7 @@
       "doi": "10.26633/rpsp.2024.139",
       "url": "https://doi.org/10.26633/rpsp.2024.139",
       "authors": "Gallego-Munuera M, Colomé-Hidalgo M",
-      "citations": 15,
+      "citations": 16,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
