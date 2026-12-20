@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-19T15:03:21.698Z",
+  "updated": "2026-12-20T15:18:05.547Z",
   "orcid": "0000-0002-4562-6491",
   "metrics": {
-    "works": 45,
-    "citations": 162,
-    "h_index": 7,
-    "i10_index": 6,
+    "works": 46,
+    "citations": 178,
+    "h_index": 8,
+    "i10_index": 7,
     "source": "OpenAlex"
   },
   "works": [
@@ -203,7 +203,7 @@
       "doi": "10.3389/fped.2024.1386082",
       "url": "https://doi.org/10.3389/fped.2024.1386082",
       "authors": "Debbag R, Ávila-Agüero ML, Brea J, Brenes-Chacon H, Colomé M, de Antonio R, et al.",
-      "citations": null,
+      "citations": 16,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
