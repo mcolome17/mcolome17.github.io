@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-23T16:43:23.417Z",
+  "updated": "2026-12-24T16:37:01.597Z",
   "orcid": "0000-0002-4562-6491",
   "metrics": {
     "works": 46,
-    "citations": 179,
+    "citations": 180,
     "h_index": 8,
     "i10_index": 7,
     "source": "OpenAlex"
@@ -137,7 +137,7 @@
       "doi": "10.1155/carm/8388244",
       "url": "https://doi.org/10.1155/carm/8388244",
       "authors": "Martín-Sanz MB, Lucas-Muñoz D, Colomé-Hidalgo M, Vásquez-Gómez G",
-      "citations": 0,
+      "citations": 1,
       "_enriched": "2026-12-03T11:44:56.268Z"
     },
     {
